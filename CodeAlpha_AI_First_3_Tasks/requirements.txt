@@ -1,0 +1,8 @@
+gradio>=5.0
+requests>=2.31
+python-dotenv>=1.0
+scikit-learn>=1.4
+nltk>=3.8
+numpy>=1.26
+music21>=9.1
+tensorflow>=2.16
